@@ -1,28 +1,37 @@
-import { Component, OnInit } from '@angular/core';
-import { Task } from '../task';
-import { Tasks as TasksService } from '../tasks';
+import { Component } from '@angular/core';
+import {Task} from '../task';
+import {Tasks as TasksService} from '../tasks';
+import {MatIconButton} from '@angular/material/button';
+import {MatIcon} from '@angular/material/icon';
+import {DatePipe} from '@angular/common';
+import {MatCardModule} from '@angular/material/card';
 
 @Component({
   selector: 'app-archive',
-  imports: [],
+  imports: [
+    MatIconButton,
+    MatIcon,
+    DatePipe,
+    MatCardModule,
+  ],
   templateUrl: './archive.html',
   styleUrl: './archive.css',
 })
-export class Archive implements OnInit {
+export class Archive {
   public tasks: Task[] = [];
 
   constructor(
-    private tasksService: TasksService,
+    private tasksService: TasksService
   ) {
   }
 
-  ngOnInit(): void {
-    this.tasksService.index(true).subscribe((tasks: Task[]) => {
+  ngOnInit() {
+    this.tasksService.index(true).subscribe((tasks) => {
       this.tasks = tasks;
     });
   }
 
-  delete(task: Task): void {
+  delete(task: Task) {
     if (!confirm('Are you sure?')) {
       return;
     }

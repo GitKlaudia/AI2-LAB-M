@@ -1,6 +1,6 @@
 header {
-  background: #dbc2ff;
-  color: #fff;
+  /*background: #dbc2ff;*/
+  /*color: #fff;*/
   padding: 20px 24px;
 }
 
@@ -9,8 +9,8 @@ footer {
   bottom: 0;
   left: 0;
   width: 100%;
-  background: #ad4ea1;
-  color: #fff;
+  /*background: #ad4ea1;*/
+  /*color: #fff;*/
   padding: 12px 24px;
 }
 
@@ -20,12 +20,14 @@ header {
   align-items: center;
 }
 
-nav a {
-  color: #fff;
+mat-chip-listbox a {
   text-decoration: none;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+nav a {
   margin-left: 15px;
 }
 
-nav a.active {
-  text-decoration: underline;
-}

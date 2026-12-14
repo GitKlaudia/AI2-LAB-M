@@ -8,7 +8,7 @@
   border: 1px solid #000;
   padding: 10px 15px;
   margin-bottom: 10px;
-  background: #fff;
+  /*background: #fff;*/
 }
 
 .title {
@@ -20,16 +20,20 @@
 }
 
 .deadline span {
-  background: #ffbff8;
+  /*background: #ffbff8;*/
   padding: 4px 10px;
-  border-radius: 5px;
+  /*border-radius: 5px;*/
 }
 
 button {
-  background: #ed6486;
-  padding: 4px 10px;
-  border: none;
-  box-shadow: none;
-  outline: none;
+  /*background: #ed6486;*/
+  /*padding: 4px 10px;*/
+  /*border: none;*/
+  /*box-shadow: none;*/
+  /*outline: none;*/
 }
-
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
